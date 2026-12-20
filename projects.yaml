@@ -4,13 +4,13 @@ en:
     link: saboga.tjarksievers.de
     notes:
       - Full-stack web app for exploring data from BoardGameGeek
-      - Collects and analyzes data on ~30,000 ranked games and ~9 million historic user ratings
-      - Backend built with FastAPI and MongoDB for efficient data ingestion and querying
+      - Collects and analyzes data on ~30,000 ranked games and ~15 million historic user ratings
+      - Backend built with Django Rest Framework and PostgreSQL for efficient data ingestion and querying
       - Frontend built with React for data exploration
     technologies:
       - Python
-      - FastAPI
-      - MongoDB
+      - Django
+      - PostgreSQL
       - React
       - TypeScript
   quant-met:
@@ -22,6 +22,7 @@ en:
       - Fully tested with extensive unit and regression tests
     technologies:
       - Python
+      - C++
 
 de:
   saboga:
@@ -29,13 +30,13 @@ de:
     link: saboga.tjarksievers.de
     notes:
       - Vollständige Webanwendung zur Analyse von Daten der Plattform BoardGameGeek
-      - Sammelt und analysiert Daten zu ca. 30.000 bewerteten Spielen und ca. 9 Millionen historischen Nutzerbewertungen
-      - Backend mit FastAPI und MongoDB zur effizienten Datenverarbeitung und -abfrage
+      - Sammelt und analysiert Daten zu ca. 30.000 bewerteten Spielen und ca. 15 Millionen historischen Nutzerbewertungen
+      - Backend mit Django Rest Framework und PostreSQL zur effizienten Datenverarbeitung und -abfrage
       - Frontend mit React für interaktive Datenvisualisierung und -exploration
     technologies:
       - Python
-      - FastAPI
-      - MongoDB
+      - Django
+      - PostgreSQL
       - React
       - TypeScript
   quant-met:
@@ -47,3 +48,4 @@ de:
       - Vollständig getestet mit Unit und Regressionstests
     technologies:
       - Python
+      - C++
